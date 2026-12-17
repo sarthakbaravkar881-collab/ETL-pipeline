@@ -1,0 +1,73 @@
+=== AQI ETL Pipeline Started ===
+Fetched 100 rows so far (total available: 4025)
+Fetched 200 rows so far (total available: 4025)
+Fetched 300 rows so far (total available: 4025)
+Extracted rows: 300
+--- Transforming Data ---
+[+] Removed 22 bad rows (missing or negative values)
+[+] dim_location: 151 rows
+[+] dim_datetime: 1 rows
+[+] fact_pollutant: 262 rows
+[+] fact_aqi: 151 rows
+--- Loading Data into PostgreSQL ---
+[+] dim_location: 14 new rows
+[+] dim_datetime: 1 new rows
+[+] fact_aqi: 151 new rows
+[+] fact_pollutant: 262 new rows
+[+] Load complete!
+=== Pipeline Finished ===
+=== AQI ETL Pipeline Started ===
+Fetched 100 rows so far (total available: 4025)
+Fetched 200 rows so far (total available: 4025)
+Fetched 300 rows so far (total available: 4025)
+Extracted rows: 300
+--- Transforming Data ---
+[+] Removed 25 bad rows (missing or negative values)
+[+] dim_location: 151 rows
+[+] dim_datetime: 1 rows
+[+] fact_pollutant: 262 rows
+[+] fact_aqi: 151 rows
+--- Loading Data into PostgreSQL ---
+[+] dim_location: 7 new rows
+[+] dim_datetime: 0 new rows
+[+] fact_aqi: 13 new rows
+[+] fact_pollutant: 23 new rows
+[+] Load complete!
+=== Pipeline Finished ===
+=== AQI ETL Pipeline Started ===
+Fetched 100 rows so far (total available: 4025)
+Fetched 200 rows so far (total available: 4025)
+Fetched 300 rows so far (total available: 4025)
+Extracted rows: 300
+--- Transforming Data ---
+[+] Removed 23 bad rows (missing or negative values)
+[+] dim_location: 159 rows
+[+] dim_datetime: 1 rows
+[+] fact_pollutant: 277 rows
+[+] fact_aqi: 159 rows
+--- Loading Data into PostgreSQL ---
+[+] dim_location: 0 new rows
+[+] dim_datetime: 0 new rows
+[+] fact_aqi: 0 new rows
+[+] fact_pollutant: 0 new rows
+[+] Load complete!
+=== Pipeline Finished ===
+=== AQI ETL Pipeline Started ===
+Fetched 100 rows so far (total available: 4025)
+Fetched 200 rows so far (total available: 4025)
+Fetched 300 rows so far (total available: 4025)
+Extracted rows: 300
+--- Transforming Data ---
+[+] Removed 22 bad rows (missing or negative values)
+[+] dim_location: 145 rows
+[+] dim_datetime: 1 rows
+[+] fact_pollutant: 249 rows
+[+] fact_aqi: 145 rows
+--- Loading Data into PostgreSQL ---
+[+] dim_location: 0 new rows
+[+] dim_datetime: 0 new rows
+[+] fact_aqi: 0 new rows
+[+] fact_pollutant: 0 new rows
+[+] Load complete!
+=== Pipeline Finished ===
+^C
